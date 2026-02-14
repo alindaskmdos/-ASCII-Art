@@ -1,0 +1,12 @@
+.vs/
+*.user
+*.suo
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+output.txt
+*.png
+*.jpg
+*.jpeg
+*.bmp

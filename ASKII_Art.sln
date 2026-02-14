@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.36105.23 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ASKII_Art", "ASKII_Art\ASKII_Art.csproj", "{A2161B2F-599D-4E32-84F1-CAD0E26A7054}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A2161B2F-599D-4E32-84F1-CAD0E26A7054}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2161B2F-599D-4E32-84F1-CAD0E26A7054}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A2161B2F-599D-4E32-84F1-CAD0E26A7054}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A2161B2F-599D-4E32-84F1-CAD0E26A7054}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {801C641B-37B2-4CA1-A070-8243D1A1D132}
+	EndGlobalSection
+EndGlobal
